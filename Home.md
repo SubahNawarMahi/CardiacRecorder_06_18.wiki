@@ -8,11 +8,11 @@
 
 ## Project Parts:
 
-* [UML Class Diagram](https://github.com/SubahNawarMahi/CardiacRecoder_06_18/wiki/UML-Class-Diagram)
+* [UML Class Diagram](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/wiki/UML-Class-Diagram)
 
-* [User Interface Mock Up](https://github.com/SubahNawarMahi/CardiacRecoder_06_18/wiki/User-Interface-Mock-Up-Page)
+* [User Interface Mock Up](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/wiki/User-Interface-Mock-Up-Page)
 
-* [Story Board Sequence](https://github.com/SubahNawarMahi/CardiacRecoder_06_18/wiki/Story-Board-Diagram)
+* [Story Board Sequence](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/wiki/Story-Board-Sequence)
 
-* [Work Distribution](https://github.com/SubahNawarMahi/CardiacRecoder_06_18/wiki/Work-Distribution)
+* [Work Distribution](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/wiki/Work-Distribution)
 
