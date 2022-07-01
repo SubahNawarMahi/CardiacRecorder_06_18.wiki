@@ -28,6 +28,8 @@
 
 * Contributed to To-do list
 
+*  Contributed in implementing application design
+
 * Implemented Splash Screen Activity, Home Activity in android studio
 
 *  Implemented Create Record Class & UI design
