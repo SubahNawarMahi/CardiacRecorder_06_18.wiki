@@ -16,9 +16,11 @@
 
 * Contributed in implementing application design
 
-* Worked with SQLite database
+* Worked with SQLite database data store, data update, data delete
 
-* Implemented database HistoryPage Activity
+* Created database HistoryPage Activity.java and customlistlayout.xml
+
+* Created fragment_history_page.xml
 
 * Database & unit testing
  
@@ -35,7 +37,13 @@
 
 *  Contributed in implementing application design
 
-* Implemented Splash Screen Activity, Home Activity in android studio
+* Created SplashScreenActivity.xml and  Splash Screen Activity.java
+
+* Created MainActivity.xml and activity_main.xml in android studio
+
+* Created  MeasureActivity.xml and createRecord.xml
+
+* Created MeasureActivity.java
 
 *  Implemented Create Record Class & UI design
 
