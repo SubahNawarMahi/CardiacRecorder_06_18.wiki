@@ -22,7 +22,7 @@
 
 * Created fragment_history_page.xml
 
-* Database & unit testing
+* Unit testing
  
 
 # Saimoon Al Farshi Oman
