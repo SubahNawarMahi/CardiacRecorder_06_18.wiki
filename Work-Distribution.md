@@ -16,7 +16,12 @@
 
 * Contributed in implementing application design
 
+* Worked with SQLite database
+
+* Implemented database HistoryPage Activity
+
 * Database & unit testing
+ 
 
 # Saimoon Al Farshi Oman
 
@@ -33,8 +38,6 @@
 * Implemented Splash Screen Activity, Home Activity in android studio
 
 *  Implemented Create Record Class & UI design
-
-* Database
 
 * Unit testing & UI testing
 
