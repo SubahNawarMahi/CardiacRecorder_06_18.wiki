@@ -28,7 +28,7 @@
 
 * Has conducted UI testing for splashscreenActivity
 
-*Has conducted UI testing for MainActivity
+* Has conducted UI testing for MainActivity
 
 # Saimoon Al Farshi Oman
 
