@@ -4,7 +4,7 @@
 
 * Created UML Class Diagram
 
-* Contributed User Interface Mock up
+* Contributed in User Interface Mock up
 
 * Created Story Board Sequence
 
