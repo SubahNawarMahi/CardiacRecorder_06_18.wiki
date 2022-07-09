@@ -16,14 +16,19 @@
 
 * Contributed in implementing application design
 
-* Worked with SQLite database data store, data update, data delete
+* Worked with SQLite database data store, data update, data delete in history page
 
-* Created database HistoryPage Activity.java and customlistlayout.xml
+* Created Adapter Class for fragment viewpager
+
+* Created database HistoryPage Activity.java 
+
+* Created customlistlayout.xml for data load
 
 * Created fragment_history_page.xml
 
-* Unit testing
- 
+* Has conducted UI testing for splashscreenActivity
+
+*Has conducted UI testing for MainActivity
 
 # Saimoon Al Farshi Oman
 
