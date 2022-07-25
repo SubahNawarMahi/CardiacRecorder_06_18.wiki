@@ -8,6 +8,8 @@
 
 ## Project Parts:
 
+* [Project Description](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/blob/main/README.md)
+
 * [UML Class Diagram](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/wiki/UML-Class-Diagram)
 
 * [User Interface Mock Up](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/wiki/User-Interface-Mock-Up-Page)
