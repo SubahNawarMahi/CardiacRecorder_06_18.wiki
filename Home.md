@@ -6,9 +6,9 @@
 
 2. [Saimoon Al Farshi Oman (1807018)](https://github.com/saimoon-oman)
 
-### [Project Problem Description](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/blob/main/project_problem_description.md)
-
 ## Project Parts:
+
+* [Project Problem Description](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/blob/main/project_problem_description.md)
 
 * [Product Backlog](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/projects/1)
 
