@@ -10,11 +10,15 @@
 
 * [Project Description](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/blob/main/README.md)
 
+* [Product Backlog](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/projects/1)
+
 * [UML Class Diagram](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/wiki/UML-Class-Diagram)
 
 * [User Interface Mock Up](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/wiki/User-Interface-Mock-Up-Page)
 
 * [Story Board Sequence](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/wiki/Story-Board-Sequence)
+
+* [Java Docs](https://subahnawarmahi.github.io/CardiacRecorder_06_18/)
 
 * [Work Distribution](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/wiki/Work-Distribution)
 
