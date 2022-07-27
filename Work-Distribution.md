@@ -28,7 +28,10 @@
 
 * Has conducted UI testing for splashscreenActivity
 
-* Has conducted UI testing for MainActivity
+* Has conducted UI testing for MainActivity, Measure Activity, History Activity
+
+* Has created, edited and merged final app demonstration video, testing videoes
+
 
 # Saimoon Al Farshi Oman
 
