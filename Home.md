@@ -12,6 +12,10 @@
 
 * [Product Backlog](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/projects/1)
 
+* [Final App Demonstration Video] (https://youtu.be/FowsHkRFfwc)
+
+* [Application Unit testing, Intent Testing and Continuous integration Video](https://youtu.be/8TLFsR6hoVc)
+
 * [UML Class Diagram](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/wiki/UML-Class-Diagram)
 
 * [User Interface Mock Up](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/wiki/User-Interface-Mock-Up-Page)
@@ -21,4 +25,5 @@
 * [Java Docs](https://subahnawarmahi.github.io/CardiacRecorder_06_18/)
 
 * [Work Distribution](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/wiki/Work-Distribution)
+
 
