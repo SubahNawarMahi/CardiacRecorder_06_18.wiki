@@ -32,6 +32,7 @@
 
 * Has created, edited and merged final app demonstration video, testing videoes
 
+* Hosted Javadoc
 
 # Saimoon Al Farshi Oman
 
@@ -55,7 +56,9 @@
 
 *  Implemented Create Record Class & UI design
 
-* Unit testing & UI testing
+* Has conducted Unit testing and Continuous Integration
+
+* Worked on JavaDoc
 
 
 
