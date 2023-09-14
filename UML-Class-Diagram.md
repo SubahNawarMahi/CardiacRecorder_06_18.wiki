@@ -1,3 +1,1 @@
-
-
-![](https://github.com/saimoon-oman/CardiacRecoder_06_18/blob/main/CardiacRecoder/UML%20Diagram/Uml.png)
+![](https://github.com/SubahNawarMahi/CardiacRecorder_06_18/blob/main/UML%20Diagram/Uml.png)
